@@ -258,6 +258,91 @@ text-align:center;
 padding:30px;
 }
 
+
+.gallery {
+    padding: 100px 8%;
+    text-align: center;
+}
+.gallery h2 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    color: #ff0080;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.gallery-grid img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+.newsletter {
+    padding: 80px 8%;
+    text-align: center;
+    background: #fff0e1;
+}
+.newsletter h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ff0080;
+}
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.newsletter input {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    min-width: 250px;
+}
+.newsletter button {
+    padding: 15px 25px;
+    border: none;
+    background: #ff0080;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+.social-icons a {
+    margin: 0 10px;
+    font-size: 22px;
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+.social-icons a:hover {
+    color: #ff7b00;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 12px 18px;
+    border: none;
+    background: #ff0080;
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+
 @media(max-width:768px){
 
 .hero-content h1{
