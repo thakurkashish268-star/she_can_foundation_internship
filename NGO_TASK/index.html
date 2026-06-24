@@ -209,6 +209,53 @@
 
 </section>
 
+
+<section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+        <img src="https://source.unsplash.com/400x300/?women,education" alt="Gallery Image 1">
+        <img src="https://source.unsplash.com/400x300/?training,women" alt="Gallery Image 2">
+        <img src="https://source.unsplash.com/400x300/?community,women" alt="Gallery Image 3">
+        <img src="https://source.unsplash.com/400x300/?leadership,women" alt="Gallery Image 4">
+    </div>
+</section>
+
+<section class="newsletter">
+    <h2>Subscribe to Our Newsletter</h2>
+    <form>
+        <input type="email" placeholder="Enter your email">
+        <button type="submit">Subscribe</button>
+    </form>
+</section>
+
+<footer>
+    <h3>She Can Foundation</h3>
+    <p>Empower • Inspire • Lead</p>
+    <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">🐦</a>
+        <a href="#">📸</a>
+    </div>
+</footer>
+
+<button id="backToTop">⬆</button>
+
+<script>
+  
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    });
+    backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+</script>
+
 <footer>
     <h3>She Can Foundation</h3>
     <p>Empower • Inspire • Lead</p>
